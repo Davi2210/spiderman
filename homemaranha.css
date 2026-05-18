@@ -1,0 +1,39 @@
+.fundo{
+    text-align: center;
+
+   
+
+}
+
+
+.sinopse{
+    text-align: center;
+}
+.diretor{
+    text-align: center;
+}
+.roteiro{
+    text-align: center;
+}
+.nome{
+    text-align: center;
+    
+}
+body{
+    background-image: url(capa.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+img{
+    height: 10rem;
+}
+p{
+    color: aqua;
+}
+h2{
+    color: aqua;
+}
+h1{
+    color: aqua;
+}
+
